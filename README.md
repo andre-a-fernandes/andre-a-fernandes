@@ -1,8 +1,13 @@
-## Hi there 👋
+## Hi there, I'm André 👋
+
+- 🫎 Alumnus of KTH, Sweden 🇸🇪
+- 🤖 Majored in Control, Robotics, and Artificial Intelligence via the MSc. in EECS @ IST, Portugal 🇵🇹
+- 📫 Currently based in the Netherlands!
+- ⚡ Excel in Computer Vision, Representation Learning, Multimodality, and more...
+- 🌱 I'm passionate and want to learn more about production ADAS/AD systems development with Python and C++
+
 
 <!--
-**andre-a-fernandes/andre-a-fernandes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
