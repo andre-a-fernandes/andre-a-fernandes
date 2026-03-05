@@ -3,7 +3,7 @@
 - 🫎 Alumnus of KTH, Sweden 🇸🇪
 - 🤖 Majored in Control, Robotics, and Artificial Intelligence via the MSc. in EECS @ IST, Portugal 🇵🇹
 - 📫 Currently based in the Netherlands!
-- ⚡ Excel in Computer Vision, Representation Learning, Multimodality, and more...
+- ⚡ Excel in Computer Vision, Representation Learning, Multimodality, and have a lot of experience in deploying ML applications in production (locally and in the Cloud)...
 - 🌱 I'm passionate and want to learn more about production ADAS/AD systems development with Python and C++
 
 
